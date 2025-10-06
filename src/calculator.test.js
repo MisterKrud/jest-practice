@@ -17,3 +17,12 @@ test('Multiplies two numbers together', () => {
 test('Divides first number by second number', () => {
     expect(calc.divide(9,3)).toBe(3)
 });
+
+test('Adds two decimal numbers', () => {
+    expect(calc.add(9.65, 3.2)).toBeCloseTo(12.85)
+});
+
+
+test('Divides first number by second number, with decimal result', () => {
+    expect(calc.divide(9,7)).toBeCloseTo(1.2857, 4)
+});
