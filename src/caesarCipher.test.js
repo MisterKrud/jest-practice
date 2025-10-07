@@ -22,6 +22,10 @@ test('Shifts letters in string by 3, resetting to "a" or "A" after "z" or "Z" re
     expect(cipher('Xylophone', 3)).toBe('Aborskrqh')
 });
 
-test('Shifts letters, but gives error if non alpha characters are used', () =>{
-    expect(cipher('Abc123')).toBe('String must be letters (A-Z or a-z) only')
+test('Shifts letters, other charcters are preserved', () =>{
+    expect(cipher('Abc123', 2)).toBe('Cde123')
+})
+
+test('Shifts letters, other charcters are preserved', () =>{
+    expect(cipher("Don't stop me now!", 1)).toBe("Epo'u tupq nf opx!")
 })
