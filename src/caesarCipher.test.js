@@ -21,3 +21,7 @@ test('Shifts capital and lowercase letters by 4', () =>{
 test('Shifts letters in string by 3, resetting to "a" or "A" after "z" or "Z" respectively', ()=>{
     expect(cipher('Xylophone', 3)).toBe('Aborskrqh')
 });
+
+test('Shifts letters, but gives error if non alpha characters are used', () =>{
+    expect(cipher('Abc123')).toBe('String must be letters (A-Z or a-z) only')
+})
